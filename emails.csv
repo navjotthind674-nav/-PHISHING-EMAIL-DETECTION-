@@ -1,0 +1,15 @@
+text,label
+"Verify your account immediately by clicking this link http://fakebank.com",phishing
+"Your bank account has been suspended. Login now.",phishing
+"Urgent action required to update your password",phishing
+"Congratulations! You won a prize. Click here.",phishing
+"Confirm your account details immediately",phishing
+"Security alert: verify your login information",phishing
+"Meeting scheduled for tomorrow at 10 AM",safe
+"Please review the attached project report",safe
+"Lunch meeting moved to 1 PM",safe
+"Thank you for your application",safe
+"Your invoice is attached",safe
+"Project submission deadline is next week",safe
+"Team meeting agenda for Monday",safe
+"Happy Birthday! Have a great day.",safe
